@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Downloads/chromedriver_win32"
+		}
+	],
+	"settings": {}
+}
